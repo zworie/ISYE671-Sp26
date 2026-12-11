@@ -63,13 +63,14 @@ home:
     - {title: Read the syllabus, text: How the course runs, link: syllabus/ISYE671_Syllabus_Spring2026.md}
     - {title: Learn AMPL in Colab, text: Week 4 tutorial lab, link: "weeks.html#w4"}
     - {title: Start Week 1, text: A first optimization problem, link: "weeks.html#w1"}
+  about:                       # full-width card above "How to use these materials" (html)
+    title: About the author
+    html: 'This open course was developed by <a href="https://wang-zt.com/">Dr. Ziteng Wang</a>, Associate Professor of Industrial and Systems Engineering at Northern Illinois University. Questions and feedback are welcome; please feel free to contact Dr. Wang at <a href="mailto:zwang3@niu.edu">zwang3@niu.edu</a>.'
   audience:
     - title: Students
       html: "Start with the syllabus. Each week, read the notes, then run the lab in Colab. The homework sets are for practice; solutions are not published."
     - title: Instructors
       html: 'Reuse and adapt freely for noncommercial teaching under <a href="LICENSE-CONTENT.html">CC BY-NC-SA 4.0</a>. For homework keys, sample exams and keys, contact <a href="mailto:zwang3@niu.edu">Dr. Ziteng Wang</a>.'
-    - title: About the author
-      html: 'This open course was developed by <a href="https://wang-zt.com/">Dr. Ziteng Wang</a>, Associate Professor of Industrial and Systems Engineering at Northern Illinois University. Questions and feedback are welcome; please feel free to contact Dr. Wang at <a href="mailto:zwang3@niu.edu">zwang3@niu.edu</a>. Personal website: <a href="https://wang-zt.com/">wang-zt.com</a>.'
   timeline_title: The semester at a glance
   timeline:
     - {part: p1}
