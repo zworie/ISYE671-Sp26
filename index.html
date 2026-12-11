@@ -3,63 +3,118 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ISYE 671 · Linear Optimization and Network Flows</title>
-<meta name="description" content="Open course materials for ISYE 671 at Northern Illinois University: lecture notes, Colab labs, homework and project case studies.">
+<meta name="color-scheme" content="light dark">
+<title>Linear, Integer and Network Optimization Models</title>
+<meta name="description" content="Linear, integer and network optimization models: open course materials based on ISYE 671 at Northern Illinois University.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Mono&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="preload" href="assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/style.css">
-<script>
-window.MathJax = { tex: { inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']] } };
-</script>
-<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+
 </head>
 <body>
-<header class="bar">
-  <div class="wrap">
-    <a class="course" href="index.html"><b>ISYE 671</b><span>Linear Optimization &amp; Network Flows</span></a>
-    <nav><a href="index.html" class="on">Home</a><a href="materials.html">Materials</a><a href="homework.html">Homework</a><a href="project.html">Project</a><a href="syllabus.html">Syllabus</a></nav>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html"><span class="logo" aria-hidden="true">671</span><span class="brand-text"><b>ISYE 671</b><small>Linear Programming and Network Flows</small></span></a>
+    <nav class="site-nav" aria-label="Primary">
+      <button class="menu-button" type="button" popovertarget="site-menu" aria-controls="site-menu"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Menu</span></button>
+      <ul id="site-menu" class="site-menu" popover="auto"><li><a href="index.html" aria-current="page">Home</a></li><li><a href="weeks.html">Weeks</a></li><li><a href="homework.html">Homework</a></li><li><a href="resources.html">Resources</a></li><li><a href="project/ISYE671_Project_Requirements.html">Project</a></li><li><a href="syllabus/ISYE671_Syllabus_Spring2026.html">Syllabus</a></li></ul>
+    </nav>
   </div>
 </header>
-<section class="hero"><div class="wrap">
-<p class="kicker">Graduate course · Northern Illinois University · Spring 2026</p>
-<h1>Linear Optimization and Network Flows</h1>
-<p>Open materials from ISYE 671: formulating linear, integer, network, stochastic and large-scale
-optimization models, and solving them with AMPL and Python in Google Colab.</p>
-<p class="who">Dr. Ziteng Wang · Industrial and Systems Engineering</p>
-<p class="actions"><a class="btn solid" href="materials.html">Browse materials</a>
-<a class="btn" href="syllabus.html">Read the syllabus</a></p></div></section>
-<main class="wrap has-hero">
-
-<div class="tiles"><a class="tile" href="materials.html"><b>Materials</b><span>15 lecture notes and slide decks, 9 Colab labs</span></a><a class="tile" href="homework.html"><b>Homework</b><span>5 assignments from Spring 2026</span></a><a class="tile" href="project.html"><b>Project</b><span>Requirements and 6 case studies</span></a><a class="tile" href="syllabus.html"><b>Syllabus</b><span>Objectives, grading, schedule, AI policy</span></a></div>
-
-<h2>Topics</h2>
-<ol class="topics"><li><a href="materials.html#m1"><span class="n">01</span><span><b>Linear optimization modeling</b><small>Weeks 3–4</small></span></a></li><li><a href="materials.html#m2"><span class="n">02</span><span><b>Integer optimization</b><small>Weeks 5–6</small></span></a></li><li><a href="materials.html#m3"><span class="n">03</span><span><b>Network flow models</b><small>Weeks 7–8</small></span></a></li><li><a href="materials.html#m4"><span class="n">04</span><span><b>Advanced LP and IP models</b><small>Weeks 11–12</small></span></a></li><li><a href="materials.html#m5"><span class="n">05</span><span><b>Optimization under uncertainty</b><small>Week 13</small></span></a></li><li><a href="materials.html#m6"><span class="n">06</span><span><b>Large-scale methods</b><small>Week 14</small></span></a></li><li><a href="materials.html#m7"><span class="n">07</span><span><b>Advanced topics and next steps</b><small>Week 15</small></span></a></li></ol>
-
-<div class="split">
+<section class="hero"><div class="wrap hero-grid">
   <div>
-    <h2>Running the labs</h2>
-    <p>Labs open directly in Google Colab, so nothing needs installing. They use AMPL, which needs a
-    free license: request one at <a href="https://ampl.com/ce">ampl.com/ce</a> and paste the UUID where a
-    notebook says <code>YOUR-AMPL-LICENSE-UUID</code>.</p>
+    <p class="kicker">Open course materials · Spring 2026</p>
+    <h1>Linear, Integer and Network <span class="ac">Optimization Models</span></h1>
+    <p class="basis">Based on NIU course ISYE 671: Linear Programming and Network Flows, a graduate course in Industrial and Systems Engineering.</p>
+    <p class="lede">Formulate optimization models, solve them in AMPL and Python, and check what the solver, or an AI, tells you.</p>
+    <p class="actions"><a class="btn primary" href="weeks.html">Explore the weeks</a><a class="btn ghost" href="syllabus/ISYE671_Syllabus_Spring2026.html">Syllabus</a></p>
   </div>
-  <div>
-    <h2>Textbook</h2>
-    <p>R. L. Rardin, <em>Optimization in Operations Research</em>, 2nd ed., Pearson.
-    Prerequisites: an undergraduate operations research course and basic programming.</p>
-  </div>
+  <ol class="start" aria-label="Start here">
+    <li><a href="syllabus/ISYE671_Syllabus_Spring2026.html"><b>Read the syllabus</b><span>How the course runs</span></a></li>
+    <li><a href="weeks.html#w4"><b>Learn AMPL in Colab</b><span>Week 4 tutorial lab</span></a></li>
+    <li><a href="weeks.html#w1"><b>Start Week 1</b><span>A first optimization problem</span></a></li>
+  </ol>
+</div></section>
+<main id="main" class="wrap">
+
+<h2 class="section-title">How to use these materials</h2>
+<div class="audience">
+  <article>
+    <h3>Students</h3>
+    <p>Start with the syllabus. Each week, read the notes, then run the lab in Colab. The homework sets are for practice; solutions are not published.</p>
+  </article>
+  <article>
+    <h3>Instructors</h3>
+    <p>Reuse and adapt freely for noncommercial teaching under <a href="LICENSE-CONTENT.html">CC BY-NC-SA 4.0</a>. For homework keys, sample exams and keys, contact <a href="mailto:zwang3@niu.edu">Dr. Ziteng Wang</a>.</p>
+  </article>
 </div>
 
-<p class="small">Download <a href="https://github.com/zworie/ISYE671-Sp26/archive/refs/heads/main.zip">all files as a zip</a> or browse them on
-<a href="https://github.com/zworie/ISYE671-Sp26">GitHub</a>. Found an error? <a href="https://github.com/zworie/ISYE671-Sp26/issues">Open an issue</a>.
-Homework solutions and exams are not published.</p>
+<h2 class="section-title">The semester at a glance</h2>
+<div class="tracks">
+  <section class="track"><h3>Part 1 · Linear, integer and network models</h3><ol><li><a href="weeks.html#w1"><span class="num">1</span>Introduction to optimization</a></li><li><a href="weeks.html#w3"><span class="num">3</span>Basic linear optimization models</a></li><li><a href="weeks.html#w4"><span class="num">4</span>Solving LP models in AMPL</a></li><li><a href="weeks.html#w5"><span class="num">5</span>Integer optimization models</a></li><li><a href="weeks.html#w6"><span class="num">6</span>Solving integer models</a></li><li><a href="weeks.html#w7"><span class="num">7–8</span>Network flow models</a></li></ol></section>
+  <a class="milestone" href="syllabus/ISYE671_Syllabus_Spring2026.html"><span class="num">10</span><b>Midterm</b><small>Weeks 1–8</small></a>
+  <section class="track"><h3>Part 2 · Advanced models and methods</h3><ol><li><a href="weeks.html#w11"><span class="num">11</span>Advanced routing models</a></li><li><a href="weeks.html#w12"><span class="num">12</span>Machine learning and optimization</a></li><li><a href="weeks.html#w13"><span class="num">13</span>Optimization under uncertainty</a></li><li><a href="weeks.html#w14"><span class="num">14</span>Large-scale methods</a></li><li><a href="weeks.html#w15"><span class="num">15</span>Advanced topics and next steps</a></li></ol></section>
+  <a class="milestone" href="project/ISYE671_Project_Requirements.html"><span class="num">P</span><b>Project and final</b><small>Weeks 16–17</small></a>
+</div>
+
+<h2 class="section-title">Jump in</h2>
+<div class="tiles">
+  <a class="tile" href="weeks.html"><b>Weeks</b><small>Notes and Colab labs</small></a>
+  <a class="tile" href="homework.html"><b>Homework</b><small>Five practice sets</small></a>
+  <a class="tile" href="resources.html"><b>Resources</b><small>AMPL guide and exercises</small></a>
+  <a class="tile" href="project/ISYE671_Project_Requirements.html"><b>Project</b><small>Requirements and six case studies</small></a>
+</div>
+
+<div class="fineprint">
+  <p><b>AMPL license.</b> The labs need an AMPL license, for example a free <a href="https://ampl.com/ce">AMPL Community Edition</a> UUID in place of <code>YOUR-AMPL-LICENSE-UUID</code>.</p>
+  <p><b>Textbook.</b> Rardin, <i>Optimization in Operations Research</i> (2nd ed.). <a href="REFERENCES.html">All references</a>.</p>
+  <p><b>AI assistance.</b> Prepared by the instructor with Claude (Anthropic). The instructor is responsible for all content.</p>
+  <p><b>Files.</b> <a href="https://github.com/zworie/ISYE671-Sp26/archive/refs/heads/main.zip">Download everything</a> or <a href="https://github.com/zworie/ISYE671-Sp26/issues">report an error</a>.</p>
+</div>
 
 </main>
-<footer class="foot">
+<footer class="site-footer">
   <div class="wrap">
-    <span>ISYE 671 · Northern Illinois University · Spring 2026 · Dr. Ziteng Wang</span>
-    <span><a href="https://github.com/zworie/ISYE671-Sp26">Source on GitHub</a> · <a href="https://github.com/zworie/ISYE671-Sp26/blob/main/LICENSE">CC BY-NC-SA 4.0</a></span>
+    <span>NIU · Spring 2026 · Dr. Ziteng Wang</span>
+    <span><a href="https://github.com/zworie/ISYE671-Sp26">GitHub</a> · <a href="LICENSE-CONTENT.html">CC BY-NC-SA 4.0</a> · <a href="https://github.com/zworie/ISYE671-Sp26/blob/main/LICENSE">MIT (code)</a></span>
   </div>
 </footer>
+<script>
+(() => {
+  const header = document.querySelector('.site-header');
+  const inner = header.querySelector('.header-inner');
+  const menu = document.getElementById('site-menu');
+  const setHeight = () => document.documentElement.style.setProperty('--header-h', header.offsetHeight + 'px');
+  new ResizeObserver(setHeight).observe(header);
+  if (!Object.hasOwn(HTMLElement.prototype, 'popover')) {
+    menu.removeAttribute('popover');
+    header.classList.add('is-wide', 'no-popover');
+    return;
+  }
+  let lastWidth = 0;
+  const layout = () => {
+    const width = header.clientWidth;
+    const wide = header.classList.contains('is-wide');
+    if (!wide && width <= lastWidth) return;
+    lastWidth = width;
+    const wasOpen = menu.matches(':popover-open');
+    header.classList.add('is-measuring', 'is-wide');
+    menu.removeAttribute('popover');
+    if (inner.scrollWidth > inner.clientWidth) {
+      header.classList.remove('is-wide');
+      menu.setAttribute('popover', 'auto');
+      if (wasOpen) menu.showPopover();
+    }
+    requestAnimationFrame(() => header.classList.remove('is-measuring'));
+  };
+  const ro = new ResizeObserver(layout);
+  ro.observe(header);
+  ro.observe(menu);
+})();
+</script>
 </body>
 </html>

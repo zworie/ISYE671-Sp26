@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>The Carpenter’s Dilemma – ISYE 671</title>
+<meta name="description" content="Linear, Integer and Network Optimization Models">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="preload" href="../assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/style.css">
+<script>
+window.MathJax = { tex: { inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']] } };
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+</head>
+<body class="doc">
+<a class="skip" href="#main">Skip to content</a>
+<div class="progress" aria-hidden="true"></div>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="../index.html"><span class="logo" aria-hidden="true">671</span><span class="brand-text"><b>ISYE 671</b><small>Linear Programming and Network Flows</small></span></a>
+    <nav class="site-nav" aria-label="Primary">
+      <button class="menu-button" type="button" popovertarget="site-menu" aria-controls="site-menu"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Menu</span></button>
+      <ul id="site-menu" class="site-menu" popover="auto"><li><a href="../index.html">Home</a></li><li><a href="../weeks.html">Weeks</a></li><li><a href="../homework.html">Homework</a></li><li><a href="../resources.html" aria-current="page">Resources</a></li><li><a href="../project/ISYE671_Project_Requirements.html">Project</a></li><li><a href="../syllabus/ISYE671_Syllabus_Spring2026.html">Syllabus</a></li></ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+<div class="docbar"><a class="back" href="../resources.html">← Resources</a><span class="dl"><a class="pill" href="ISYE671_Wk01_Exercise_Carpenters_Dilemma.pdf" download>PDF</a> <a class="pill" href="ISYE671_Wk01_Exercise_Carpenters_Dilemma.md" download>Markdown</a></span></div>
+<article class="prose">
+<h1 id="in-class-exercise-the-carpenters-dilemma">In-Class Exercise: The Carpenter’s Dilemma</h1>
+<p><strong>Time Limit:</strong> 15 Minutes</p>
+<p><strong>Tools Allowed:</strong> Pen &amp; Paper, Excel, Calculator, Python, AI, or Guesswork.</p>
+<p><em>This exercise was prepared with the assistance of Claude (Anthropic). The instructor is responsible for all content and any errors.</em></p>
+<h3 id="the-scenario">The Scenario</h3>
+<p>You are the production manager of a boutique furniture workshop. You produce two high-end products: <strong>Oak Tables</strong> and <strong>Oak Chairs</strong>.</p>
+<p>Your goal is to determine the weekly production plan that maximizes your <strong>Total Profit</strong>.</p>
+<h3 id="the-data">The Data</h3>
+<p><strong>1. Financials</strong></p>
+<ul>
+<li><p><strong>Tables:</strong> Profit is <strong>$100.00</strong> per unit.</p></li>
+<li><p><strong>Chairs:</strong> Profit is <strong>$30.00</strong> per unit.</p></li>
+</ul>
+<p>2. Resource Constraints</p>
+<p>You have limited supplies for this week:</p>
+<ul>
+<li><p><strong>Wood:</strong> You have <strong>200 board-feet</strong> of oak available.</p>
+<ul>
+<li><p>One Table uses <strong>20</strong> board-feet.</p></li>
+<li><p>One Chair uses <strong>5</strong> board-feet.</p></li>
+</ul></li>
+<li><p><strong>Labor:</strong> You have <strong>40 hours</strong> of skilled labor available.</p>
+<ul>
+<li><p>One Table takes <strong>5</strong> hours to build.</p></li>
+<li><p>One Chair takes <strong>2</strong> hours to build.</p></li>
+</ul></li>
+</ul>
+<p>3. The “Marketing” Constraint (Read Carefully)</p>
+<p>Because customers typically buy dining sets, you have a strict policy:</p>
+<ul>
+<li><p>For every <strong>1 Table</strong> you produce, you must produce <strong>at least 4 Chairs</strong>.</p></li>
+<li><p><em>Note:</em> You are allowed to produce extra chairs (spare chairs are sold individually), but you cannot produce fewer than 4 chairs per table.</p></li>
+</ul>
+<p><strong>4. The “Physical” Constraint</strong></p>
+<ul>
+<li>You cannot sell half a table or half a chair. All production numbers must be <strong>whole numbers (Integers)</strong>.</li>
+</ul>
+<h3 id="your-task">Your Task</h3>
+<p>Answer the following questions:</p>
+<ol type="1">
+<li><p><strong>The Plan:</strong> How many Tables and how many Chairs should you make?</p></li>
+<li><p><strong>The Result:</strong> What is your maximum Total Profit?</p></li>
+<li><p><strong>The Logic:</strong> If you used a tool (like AI or Excel), did it give you a valid answer? If you guessed, how did you verify your answer is actually feasible?</p></li>
+</ol>
+
+</article>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <span>NIU · Spring 2026 · Dr. Ziteng Wang</span>
+    <span><a href="https://github.com/zworie/ISYE671-Sp26">GitHub</a> · <a href="../LICENSE-CONTENT.html">CC BY-NC-SA 4.0</a> · <a href="https://github.com/zworie/ISYE671-Sp26/blob/main/LICENSE">MIT (code)</a></span>
+  </div>
+</footer>
+<script>
+(() => {
+  const header = document.querySelector('.site-header');
+  const inner = header.querySelector('.header-inner');
+  const menu = document.getElementById('site-menu');
+  const setHeight = () => document.documentElement.style.setProperty('--header-h', header.offsetHeight + 'px');
+  new ResizeObserver(setHeight).observe(header);
+  if (!Object.hasOwn(HTMLElement.prototype, 'popover')) {
+    menu.removeAttribute('popover');
+    header.classList.add('is-wide', 'no-popover');
+    return;
+  }
+  let lastWidth = 0;
+  const layout = () => {
+    const width = header.clientWidth;
+    const wide = header.classList.contains('is-wide');
+    if (!wide && width <= lastWidth) return;
+    lastWidth = width;
+    const wasOpen = menu.matches(':popover-open');
+    header.classList.add('is-measuring', 'is-wide');
+    menu.removeAttribute('popover');
+    if (inner.scrollWidth > inner.clientWidth) {
+      header.classList.remove('is-wide');
+      menu.setAttribute('popover', 'auto');
+      if (wasOpen) menu.showPopover();
+    }
+    requestAnimationFrame(() => header.classList.remove('is-measuring'));
+  };
+  const ro = new ResizeObserver(layout);
+  ro.observe(header);
+  ro.observe(menu);
+})();
+</script>
+</body>
+</html>

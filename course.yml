@@ -1,0 +1,222 @@
+# Course website configuration, read by tools/build.py.
+# Everything specific to this course lives here; tools/build.py and assets/ are shared
+# across courses (template: zworie/course-site-template).
+#
+# Paths are relative to the repository root. A link to a .md file becomes its .html page,
+# a link to an .ipynb file opens in Google Colab, anything else is linked as is.
+# Text fields marked "html" may contain inline HTML; {repo_url} and {branch} are filled in.
+
+repo: zworie/ISYE671-Sp26
+branch: main
+
+site:
+  title: Linear, Integer and Network Optimization Models
+  short: ISYE 671
+  logo: "671"
+  tagline: Linear Programming and Network Flows
+  description: "Linear, integer and network optimization models: open course materials based on ISYE 671 at Northern Illinois University."
+  footer: NIU · Spring 2026 · Dr. Ziteng Wang
+  content_license: {label: CC BY-NC-SA 4.0, page: LICENSE-CONTENT.md}
+  code_license: {label: MIT (code), file: LICENSE}
+
+nav:
+  - [Home, index.html]
+  - [Weeks, weeks.html]
+  - [Homework, homework.html]
+  - [Resources, resources.html]
+  - [Project, project/ISYE671_Project_Requirements.md]
+  - [Syllabus, syllabus/ISYE671_Syllabus_Spring2026.md]
+
+docs:
+  dirs: [syllabus, lectures, homework, handouts, project]
+  root: [REFERENCES.md, LICENSE-CONTENT.md]
+  sections:
+    lectures: Weeks
+    homework: Homework
+    handouts: Resources
+    REFERENCES.md: Resources
+    project: Project
+    syllabus: Syllabus
+  titles:
+    syllabus/ISYE671_Syllabus_Spring2026.md: Syllabus
+    project/ISYE671_Project_Requirements.md: Course project
+    LICENSE-CONTENT.md: Content license
+    lectures/Week03/ISYE671_Wk03_Study_Guide_What_If_Scenarios.md: "Week 3 study guide: “What if?” scenarios"
+    lectures/Week13/ISYE671_Wk13_Notes_Stochastic_Optimization.md: "Week 13: Stochastic optimization"
+    lectures/Week15/ISYE671_Wk15_Notes_What_Now.md: "Week 15: What now?"
+    project/ISYE671_Project_Case_1_Linear_Programming.md: "Case study 1: Linear programming"
+    project/ISYE671_Project_Case_2_Integer_Programming.md: "Case study 2: Integer programming"
+    project/ISYE671_Project_Case_3_Network_Models.md: "Case study 3: Network models"
+    project/ISYE671_Project_Case_4_Routing.md: "Case study 4: Routing"
+    project/ISYE671_Project_Case_5_Stochastic_LP.md: "Case study 5: Stochastic LP"
+    project/ISYE671_Project_Case_6_Large_Scale.md: "Case study 6: Large-scale LP/IP"
+
+home:
+  kicker: Open course materials · Spring 2026
+  title_html: Linear, Integer and Network <span class="ac">Optimization Models</span>
+  based_on: "Based on NIU course ISYE 671: Linear Programming and Network Flows, a graduate course in Industrial and Systems Engineering."
+  lede: Formulate optimization models, solve them in AMPL and Python, and check what the solver, or an AI, tells you.
+  buttons:
+    - {label: Explore the weeks, link: weeks.html, style: primary}
+    - {label: Syllabus, link: syllabus/ISYE671_Syllabus_Spring2026.md, style: ghost}
+  start:
+    - {title: Read the syllabus, text: How the course runs, link: syllabus/ISYE671_Syllabus_Spring2026.md}
+    - {title: Learn AMPL in Colab, text: Week 4 tutorial lab, link: "weeks.html#w4"}
+    - {title: Start Week 1, text: A first optimization problem, link: "weeks.html#w1"}
+  audience:
+    - title: Students
+      html: "Start with the syllabus. Each week, read the notes, then run the lab in Colab. The homework sets are for practice; solutions are not published."
+    - title: Instructors
+      html: 'Reuse and adapt freely for noncommercial teaching under <a href="LICENSE-CONTENT.html">CC BY-NC-SA 4.0</a>. For homework keys, sample exams and keys, contact <a href="mailto:zwang3@niu.edu">Dr. Ziteng Wang</a>.'
+  timeline_title: The semester at a glance
+  timeline:
+    - {part: p1}
+    - {milestone: Midterm, badge: "10", note: Weeks 1–8, link: syllabus/ISYE671_Syllabus_Spring2026.md}
+    - {part: p2}
+    - {milestone: Project and final, badge: P, note: Weeks 16–17, link: project/ISYE671_Project_Requirements.md}
+  tiles:
+    - {title: Weeks, text: Notes and Colab labs, link: weeks.html}
+    - {title: Homework, text: Five practice sets, link: homework.html}
+    - {title: Resources, text: AMPL guide and exercises, link: resources.html}
+    - {title: Project, text: Requirements and six case studies, link: project/ISYE671_Project_Requirements.md}
+  fineprint:
+    - '<b>AMPL license.</b> The labs need an AMPL license, for example a free <a href="https://ampl.com/ce">AMPL Community Edition</a> UUID in place of <code>YOUR-AMPL-LICENSE-UUID</code>.'
+    - '<b>Textbook.</b> Rardin, <i>Optimization in Operations Research</i> (2nd ed.). <a href="REFERENCES.html">All references</a>.'
+    - '<b>AI assistance.</b> Prepared by the instructor with Claude (Anthropic). The instructor is responsible for all content.'
+    - '<b>Files.</b> <a href="{repo_url}/archive/refs/heads/{branch}.zip">Download everything</a> or <a href="{repo_url}/issues">report an error</a>.'
+
+parts:
+  - {id: p1, label: "Part 1 · Linear, integer and network models"}
+  - {id: p2, label: "Part 2 · Advanced models and methods"}
+
+weeks_intro: Read the notes, then run the lab.
+
+# Item kinds (chip style): notes, slides, lab, data, reading, exercise, extra, prep.
+weeks:
+  - n: "1"
+    part: p1
+    title: Introduction to optimization
+    summary: Course overview and a first production-planning problem.
+    items:
+      - [exercise, Exercise, handouts/ISYE671_Wk01_Exercise_Carpenters_Dilemma.md]
+    hw: []
+  - n: "3"
+    part: p1
+    title: Basic linear optimization models
+    summary: Adapting textbook LP models when requirements change.
+    items:
+      - [extra, Study guide, lectures/Week03/ISYE671_Wk03_Study_Guide_What_If_Scenarios.md]
+    hw: []
+  - n: "4"
+    part: p1
+    title: Solving LP models in AMPL
+    summary: Sets, parameters, .mod and .dat files, and shadow prices from Python.
+    items:
+      - [slides, Slides, lectures/Week04/ISYE671_Wk04_Slides_Optimization_with_Python_and_AMPL.pdf]
+      - [lab, AMPL tutorial, lectures/Week04/ISYE671_Wk04_Lab_AMPL_Tutorial.ipynb]
+      - [lab, Three ways to build a model, lectures/Week04/ISYE671_Wk04_Lab_AMPL_Three_Ways.ipynb]
+      - [reading, AMPL quick reference, handouts/ISYE671_Handout_AMPL_Quick_Reference_Guide.md]
+    hw: ["2"]
+  - n: "5"
+    part: p1
+    title: Integer optimization models
+    summary: Fixed charges, capital budgeting, set covering, facility location, network design, scheduling.
+    items:
+      - [notes, Notes, lectures/Week05/ISYE671_Wk05_Notes_Integer_Models.md]
+      - [exercise, Exercise, handouts/ISYE671_Wk05_Exercise_Orbital_Payload.md]
+    hw: ["3"]
+  - n: "6"
+    part: p1
+    title: Solving integer models
+    summary: LP relaxation, branch and bound, cutting planes, and reading a solver log.
+    items:
+      - [notes, Notes, lectures/Week06/ISYE671_Wk06_Notes_Solving_Integer_Models.md]
+      - [lab, Lab, lectures/Week06/ISYE671_Wk06_Lab_Solving_Integer_Models.ipynb]
+      - [exercise, Modeling exercises, lectures/Week06/ISYE671_Wk06_Exercises_Integer_Modeling.ipynb]
+    hw: []
+  - n: "7–8"
+    part: p1
+    title: Network flow models
+    summary: Minimum cost flow, max flow, shortest path, transportation, assignment, matching.
+    items:
+      - [notes, Notes, lectures/Week07/ISYE671_Wk07_Notes_Network_Flow_Models.md]
+      - [lab, Lab, lectures/Week07/ISYE671_Wk07_Lab_Network_Flow_Models.ipynb]
+    hw: ["5"]
+  - n: "11"
+    part: p2
+    title: Advanced routing models
+    summary: Traveling salesman and vehicle routing formulations.
+    items:
+      - [notes, Notes, lectures/Week11/ISYE671_Wk11_Notes_Advanced_Routing.md]
+      - [lab, Lab, lectures/Week11/ISYE671_Wk11_Lab_Advanced_Routing.ipynb]
+    hw: ["6"]
+  - n: "12"
+    part: p2
+    title: Machine learning and optimization
+    summary: Regression, SVMs, clustering and classification trees as LPs and MIPs.
+    items:
+      - [notes, Notes, lectures/Week12/ISYE671_Wk12_Notes_ML_and_Optimization.md]
+      - [lab, Lab, lectures/Week12/ISYE671_Wk12_Lab_ML_and_Optimization.ipynb]
+    hw: []
+  - n: "13"
+    part: p2
+    title: Optimization under uncertainty
+    summary: Two-stage stochastic programs, VSS and EVPI, chance constraints, robust optimization.
+    items:
+      - [notes, Notes, lectures/Week13/ISYE671_Wk13_Notes_Optimization_under_Uncertainty.md]
+      - [notes, Stochastic optimization, lectures/Week13/ISYE671_Wk13_Notes_Stochastic_Optimization.md]
+      - [lab, Lab, lectures/Week13/ISYE671_Wk13_Lab_Optimization_under_Uncertainty.ipynb]
+    hw: ["7"]
+  - n: "14"
+    part: p2
+    title: Large-scale methods
+    summary: Column generation, Dantzig–Wolfe, Benders and Lagrangian relaxation.
+    items:
+      - [notes, Notes, lectures/Week14/ISYE671_Wk14_Notes_Large_Scale_Methods.md]
+      - [lab, Lab, lectures/Week14/ISYE671_Wk14_Lab_Large_Scale_Methods.ipynb]
+    hw: []
+  - n: "15"
+    part: p2
+    title: Advanced topics and next steps
+    summary: Bilevel optimization, and where to go after this course.
+    items:
+      - [notes, Bilevel optimization, lectures/Week15/ISYE671_Wk15_Notes_Bilevel_Optimization.md]
+      - [notes, "What now?", lectures/Week15/ISYE671_Wk15_Notes_What_Now.md]
+      - [slides, Slides, lectures/Week15/ISYE671_Wk15_Slides_What_Now.pdf]
+    hw: []
+
+homework_intro: Practice sets. Solutions are not published.
+
+homework:
+  - {n: "2", topic: AMPL tutorial exercises and textbook LP applications, week: Week 4, file: homework/ISYE671_HW2.md, part: p1}
+  - {n: "3", topic: Integer optimization formulations, week: Weeks 5–6, file: homework/ISYE671_HW3.md, part: p1}
+  - {n: "5", topic: Network flow practice problems, week: Weeks 7–8, file: homework/ISYE671_HW5.md, part: p1}
+  - {n: "6", topic: TSP and VRP modeling, week: Week 11, file: homework/ISYE671_HW6.md, part: p2}
+  - {n: "7", topic: Optimization under uncertainty, week: Week 13, file: homework/ISYE671_HW7.md, part: p2}
+
+resources_intro: Guides, exercises and references.
+
+resources:
+  - title: AMPL
+    intro: Syntax and modeling patterns.
+    items:
+      - [AMPL quick reference guide, handouts/ISYE671_Handout_AMPL_Quick_Reference_Guide.md]
+  - title: In-class exercises
+    intro: Ungraded, 15 minutes each.
+    items:
+      - ["The Carpenter’s Dilemma", handouts/ISYE671_Wk01_Exercise_Carpenters_Dilemma.md]
+      - [The Orbital Payload, handouts/ISYE671_Wk05_Exercise_Orbital_Payload.md]
+  - title: Project
+    intro: Requirements and the six case studies.
+    items:
+      - [Project requirements, project/ISYE671_Project_Requirements.md]
+      - [Case study 1 · Linear programming, project/ISYE671_Project_Case_1_Linear_Programming.md]
+      - [Case study 2 · Integer programming, project/ISYE671_Project_Case_2_Integer_Programming.md]
+      - [Case study 3 · Network models, project/ISYE671_Project_Case_3_Network_Models.md]
+      - [Case study 4 · Routing, project/ISYE671_Project_Case_4_Routing.md]
+      - [Case study 5 · Stochastic LP, project/ISYE671_Project_Case_5_Stochastic_LP.md]
+      - [Case study 6 · Large-scale LP/IP, project/ISYE671_Project_Case_6_Large_Scale.md]
+  - title: References
+    intro: Every source cited in the materials.
+    items:
+      - [Consolidated references, REFERENCES.md]

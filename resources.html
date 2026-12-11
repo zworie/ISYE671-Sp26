@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Resources – ISYE 671</title>
+<meta name="description" content="Linear, Integer and Network Optimization Models">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="preload" href="assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
+
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html"><span class="logo" aria-hidden="true">671</span><span class="brand-text"><b>ISYE 671</b><small>Linear Programming and Network Flows</small></span></a>
+    <nav class="site-nav" aria-label="Primary">
+      <button class="menu-button" type="button" popovertarget="site-menu" aria-controls="site-menu"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Menu</span></button>
+      <ul id="site-menu" class="site-menu" popover="auto"><li><a href="index.html">Home</a></li><li><a href="weeks.html">Weeks</a></li><li><a href="homework.html">Homework</a></li><li><a href="resources.html" aria-current="page">Resources</a></li><li><a href="project/ISYE671_Project_Requirements.html">Project</a></li><li><a href="syllabus/ISYE671_Syllabus_Spring2026.html">Syllabus</a></li></ul>
+    </nav>
+  </div>
+</header>
+<section class="hero"><div class="wrap"><h1>Resources</h1><p>Guides, exercises and references.</p></div></section>
+<main id="main" class="wrap">
+<div class="res-grid"><article class="res"><h2>AMPL</h2><p>Syntax and modeling patterns.</p><ul><li><a href="handouts/ISYE671_Handout_AMPL_Quick_Reference_Guide.html">AMPL quick reference guide</a></li></ul></article><article class="res"><h2>In-class exercises</h2><p>Ungraded, 15 minutes each.</p><ul><li><a href="handouts/ISYE671_Wk01_Exercise_Carpenters_Dilemma.html">The Carpenter’s Dilemma</a></li><li><a href="handouts/ISYE671_Wk05_Exercise_Orbital_Payload.html">The Orbital Payload</a></li></ul></article><article class="res"><h2>Project</h2><p>Requirements and the six case studies.</p><ul><li><a href="project/ISYE671_Project_Requirements.html">Project requirements</a></li><li><a href="project/ISYE671_Project_Case_1_Linear_Programming.html">Case study 1 · Linear programming</a></li><li><a href="project/ISYE671_Project_Case_2_Integer_Programming.html">Case study 2 · Integer programming</a></li><li><a href="project/ISYE671_Project_Case_3_Network_Models.html">Case study 3 · Network models</a></li><li><a href="project/ISYE671_Project_Case_4_Routing.html">Case study 4 · Routing</a></li><li><a href="project/ISYE671_Project_Case_5_Stochastic_LP.html">Case study 5 · Stochastic LP</a></li><li><a href="project/ISYE671_Project_Case_6_Large_Scale.html">Case study 6 · Large-scale LP/IP</a></li></ul></article><article class="res"><h2>References</h2><p>Every source cited in the materials.</p><ul><li><a href="REFERENCES.html">Consolidated references</a></li></ul></article></div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <span>NIU · Spring 2026 · Dr. Ziteng Wang</span>
+    <span><a href="https://github.com/zworie/ISYE671-Sp26">GitHub</a> · <a href="LICENSE-CONTENT.html">CC BY-NC-SA 4.0</a> · <a href="https://github.com/zworie/ISYE671-Sp26/blob/main/LICENSE">MIT (code)</a></span>
+  </div>
+</footer>
+<script>
+(() => {
+  const header = document.querySelector('.site-header');
+  const inner = header.querySelector('.header-inner');
+  const menu = document.getElementById('site-menu');
+  const setHeight = () => document.documentElement.style.setProperty('--header-h', header.offsetHeight + 'px');
+  new ResizeObserver(setHeight).observe(header);
+  if (!Object.hasOwn(HTMLElement.prototype, 'popover')) {
+    menu.removeAttribute('popover');
+    header.classList.add('is-wide', 'no-popover');
+    return;
+  }
+  let lastWidth = 0;
+  const layout = () => {
+    const width = header.clientWidth;
+    const wide = header.classList.contains('is-wide');
+    if (!wide && width <= lastWidth) return;
+    lastWidth = width;
+    const wasOpen = menu.matches(':popover-open');
+    header.classList.add('is-measuring', 'is-wide');
+    menu.removeAttribute('popover');
+    if (inner.scrollWidth > inner.clientWidth) {
+      header.classList.remove('is-wide');
+      menu.setAttribute('popover', 'auto');
+      if (wasOpen) menu.showPopover();
+    }
+    requestAnimationFrame(() => header.classList.remove('is-measuring'));
+  };
+  const ro = new ResizeObserver(layout);
+  ro.observe(header);
+  ro.observe(menu);
+})();
+</script>
+</body>
+</html>

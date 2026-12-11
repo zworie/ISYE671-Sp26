@@ -3,40 +3,90 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
 <title>Homework – ISYE 671</title>
-<meta name="description" content="ISYE 671 · Linear Optimization and Network Flows">
+<meta name="description" content="Linear, Integer and Network Optimization Models">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Mono&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="preload" href="assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/style.css">
-<script>
-window.MathJax = { tex: { inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']] } };
-</script>
-<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+
 </head>
 <body>
-<header class="bar">
-  <div class="wrap">
-    <a class="course" href="index.html"><b>ISYE 671</b><span>Linear Optimization &amp; Network Flows</span></a>
-    <nav><a href="index.html">Home</a><a href="materials.html">Materials</a><a href="homework.html" class="on">Homework</a><a href="project.html">Project</a><a href="syllabus.html">Syllabus</a></nav>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html"><span class="logo" aria-hidden="true">671</span><span class="brand-text"><b>ISYE 671</b><small>Linear Programming and Network Flows</small></span></a>
+    <nav class="site-nav" aria-label="Primary">
+      <button class="menu-button" type="button" popovertarget="site-menu" aria-controls="site-menu"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Menu</span></button>
+      <ul id="site-menu" class="site-menu" popover="auto"><li><a href="index.html">Home</a></li><li><a href="weeks.html">Weeks</a></li><li><a href="homework.html" aria-current="page">Homework</a></li><li><a href="resources.html">Resources</a></li><li><a href="project/ISYE671_Project_Requirements.html">Project</a></li><li><a href="syllabus/ISYE671_Syllabus_Spring2026.html">Syllabus</a></li></ul>
+    </nav>
   </div>
 </header>
-<section class="hero"><div class="wrap"><h1>Homework</h1><p>Assignments as given in Spring 2026. Solutions are not published.</p></div></section>
-<main class="wrap has-hero">
-
-<table class="grid">
-<thead><tr><th>Assignment</th><th>Topic</th><th class="r">File</th></tr></thead>
-<tbody><tr><td><a href="homework/hw2.html">Homework 2</a></td><td>AMPL tutorial exercises; Rardin Ch. 4 LP applications</td><td class="r"><a href="homework/hw2.docx" download>DOCX</a></td></tr><tr><td><a href="homework/hw3.html">Homework 3</a></td><td>Integer optimization formulation exercises</td><td class="r"><a href="homework/hw3.docx" download>DOCX</a></td></tr><tr><td><a href="homework/hw5.html">Homework 5</a></td><td>Network flow practice problems</td><td class="r"><a href="homework/hw5.docx" download>DOCX</a></td></tr><tr><td><a href="homework/hw6.html">Homework 6</a></td><td>TSP and VRP modeling and implementation</td><td class="r"><a href="homework/hw6.docx" download>DOCX</a></td></tr><tr><td><a href="homework/hw7.html">Homework 7</a></td><td>Optimization under uncertainty exercises</td><td class="r"><a href="homework/hw7.docx" download>DOCX</a></td></tr></tbody>
-</table>
-<p class="small">Most assignments point to exercises in the <a href="materials.html">lecture notes and labs</a>.
-Homework 1 and 4 are not included.</p>
-
+<section class="hero"><div class="wrap"><h1>Homework</h1><p>Practice sets. Solutions are not published.</p></div></section>
+<main id="main" class="wrap">
+<div class="cards"><article class="week p1">
+  <header><span class="badge" aria-hidden="true">2</span><hgroup><p class="eyebrow">Week 4</p><h2>Homework 2</h2></hgroup></header>
+  <p>AMPL tutorial exercises and textbook LP applications</p>
+  <footer><a class="chip notes" href="homework/ISYE671_HW2.html">Read<span class="sr"> Homework 2</span></a><a class="chip extra" href="homework/ISYE671_HW2.pdf" download>PDF<span class="sr"> of Homework 2</span></a></footer>
+</article><article class="week p1">
+  <header><span class="badge" aria-hidden="true">3</span><hgroup><p class="eyebrow">Weeks 5–6</p><h2>Homework 3</h2></hgroup></header>
+  <p>Integer optimization formulations</p>
+  <footer><a class="chip notes" href="homework/ISYE671_HW3.html">Read<span class="sr"> Homework 3</span></a><a class="chip extra" href="homework/ISYE671_HW3.pdf" download>PDF<span class="sr"> of Homework 3</span></a></footer>
+</article><article class="week p1">
+  <header><span class="badge" aria-hidden="true">5</span><hgroup><p class="eyebrow">Weeks 7–8</p><h2>Homework 5</h2></hgroup></header>
+  <p>Network flow practice problems</p>
+  <footer><a class="chip notes" href="homework/ISYE671_HW5.html">Read<span class="sr"> Homework 5</span></a><a class="chip extra" href="homework/ISYE671_HW5.pdf" download>PDF<span class="sr"> of Homework 5</span></a></footer>
+</article><article class="week p2">
+  <header><span class="badge" aria-hidden="true">6</span><hgroup><p class="eyebrow">Week 11</p><h2>Homework 6</h2></hgroup></header>
+  <p>TSP and VRP modeling</p>
+  <footer><a class="chip notes" href="homework/ISYE671_HW6.html">Read<span class="sr"> Homework 6</span></a><a class="chip extra" href="homework/ISYE671_HW6.pdf" download>PDF<span class="sr"> of Homework 6</span></a></footer>
+</article><article class="week p2">
+  <header><span class="badge" aria-hidden="true">7</span><hgroup><p class="eyebrow">Week 13</p><h2>Homework 7</h2></hgroup></header>
+  <p>Optimization under uncertainty</p>
+  <footer><a class="chip notes" href="homework/ISYE671_HW7.html">Read<span class="sr"> Homework 7</span></a><a class="chip extra" href="homework/ISYE671_HW7.pdf" download>PDF<span class="sr"> of Homework 7</span></a></footer>
+</article></div>
 </main>
-<footer class="foot">
+<footer class="site-footer">
   <div class="wrap">
-    <span>ISYE 671 · Northern Illinois University · Spring 2026 · Dr. Ziteng Wang</span>
-    <span><a href="https://github.com/zworie/ISYE671-Sp26">Source on GitHub</a> · <a href="https://github.com/zworie/ISYE671-Sp26/blob/main/LICENSE">CC BY-NC-SA 4.0</a></span>
+    <span>NIU · Spring 2026 · Dr. Ziteng Wang</span>
+    <span><a href="https://github.com/zworie/ISYE671-Sp26">GitHub</a> · <a href="LICENSE-CONTENT.html">CC BY-NC-SA 4.0</a> · <a href="https://github.com/zworie/ISYE671-Sp26/blob/main/LICENSE">MIT (code)</a></span>
   </div>
 </footer>
+<script>
+(() => {
+  const header = document.querySelector('.site-header');
+  const inner = header.querySelector('.header-inner');
+  const menu = document.getElementById('site-menu');
+  const setHeight = () => document.documentElement.style.setProperty('--header-h', header.offsetHeight + 'px');
+  new ResizeObserver(setHeight).observe(header);
+  if (!Object.hasOwn(HTMLElement.prototype, 'popover')) {
+    menu.removeAttribute('popover');
+    header.classList.add('is-wide', 'no-popover');
+    return;
+  }
+  let lastWidth = 0;
+  const layout = () => {
+    const width = header.clientWidth;
+    const wide = header.classList.contains('is-wide');
+    if (!wide && width <= lastWidth) return;
+    lastWidth = width;
+    const wasOpen = menu.matches(':popover-open');
+    header.classList.add('is-measuring', 'is-wide');
+    menu.removeAttribute('popover');
+    if (inner.scrollWidth > inner.clientWidth) {
+      header.classList.remove('is-wide');
+      menu.setAttribute('popover', 'auto');
+      if (wasOpen) menu.showPopover();
+    }
+    requestAnimationFrame(() => header.classList.remove('is-measuring'));
+  };
+  const ro = new ResizeObserver(layout);
+  ro.observe(header);
+  ro.observe(menu);
+})();
+</script>
 </body>
 </html>
