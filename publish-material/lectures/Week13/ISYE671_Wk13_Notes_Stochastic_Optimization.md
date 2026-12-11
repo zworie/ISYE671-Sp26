@@ -371,7 +371,7 @@ This is the **explicit extensive form** approach. For modest numbers of scenario
 
 ## References
 
-- Rardin, R.L. *Optimization in Operations Research*, 2nd edition. Chapter 16 (stochastic programming overview).
+- Rardin, R.L. (2016). *Optimization in Operations Research*, 2nd edition. Chapter 16 (stochastic programming overview).
 - Birge, J.R. and Louveaux, F. *Introduction to Stochastic Programming*, 2nd edition. Springer, 2011.
 - Ben-Tal, A., El Ghaoui, L., and Nemirovski, A. *Robust Optimization*. Princeton University Press, 2009.
 - Bertsimas, D. and Sim, M. "The price of robustness." *Operations Research*, 52(1):35–53, 2004.

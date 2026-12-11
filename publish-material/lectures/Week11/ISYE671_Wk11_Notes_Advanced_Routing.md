@@ -289,7 +289,7 @@ The routing formulations in this lecture draw on concepts from earlier weeks:
 
 ## References
 
-- Rardin, R.L. *Optimization in Operations Research*, 2nd edition. Chapter 11 (integer programming models), Chapter 10 (network models).
+- Rardin, R.L. (2016). *Optimization in Operations Research*, 2nd edition. Chapter 11 (integer programming models), Chapter 10 (network models).
 - Toth, P. and Vigo, D. *The Vehicle Routing Problem*. SIAM, 2002.
 - Miller, C.E., Tucker, A.W., and Zemlin, R.A. "Integer programming formulation of traveling salesman problems." *Journal of the ACM*, 7(4):326–329, 1960.
 - Dantzig, G.B., Fulkerson, D.R., and Johnson, S.M. "Solution of a large-scale traveling-salesman problem." *Operations Research*, 2(4):393–410, 1954.

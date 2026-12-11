@@ -6,7 +6,7 @@ Northern Illinois University · Spring 2026 · Dr. Ziteng Wang
 
 ## Course textbook
 
-- Rardin, R. L. *Optimization in Operations Research* (2nd ed.). Pearson.
+- Rardin, R. L. (2016). *Optimization in Operations Research* (2nd ed.). Pearson.
 
 Several lecture notes reproduce, for teaching purposes, data and models from textbook applications, examples, tables and figures; each is labeled with its Rardin number where it appears. The textbook itself is not reproduced here.
 

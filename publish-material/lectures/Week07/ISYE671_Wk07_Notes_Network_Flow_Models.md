@@ -589,7 +589,7 @@ Bipartite matching, by contrast, maps directly to an assignment problem on a bip
 
 ## References
 
-- Rardin, R. L. (2017). *Optimization in Operations Research*, 2nd ed. Pearson. Chapters 9–11.
+- Rardin, R. L. (2016). *Optimization in Operations Research*, 2nd ed. Pearson. Chapters 9–11.
 - Ahuja, R. K., Magnanti, T. L., & Orlin, J. B. (1993). *Network Flows: Theory, Algorithms, and Applications*. Prentice Hall.
 - Ford, L. R. & Fulkerson, D. R. (1956). Maximal flow through a network. *Canadian Journal of Mathematics*, 8, 399–404.
 

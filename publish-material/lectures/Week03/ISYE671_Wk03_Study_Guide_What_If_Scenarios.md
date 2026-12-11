@@ -210,4 +210,4 @@
 
 This study guide was written by the instructor for ISYE 671 (Spring 2026) with the assistance of Claude (Anthropic). The base models (Forest Service allocation, Swedish Steel blending, Tubular Products operations planning and Ohio National Bank shift scheduling) are textbook Applications 4.1, 4.2, 4.3 and 4.5, as labeled; the scenarios and their modifications are the instructor's.
 
-- Rardin, R. L. *Optimization in Operations Research* (2nd ed.). Pearson.
+- Rardin, R. L. (2016). *Optimization in Operations Research* (2nd ed.). Pearson.

@@ -294,7 +294,7 @@ In the notebook, we will scale up the scheduling problem from 3 jobs to 5, 7, 9,
 
 These notes were written by the instructor for ISYE 671 (Spring 2026) with the assistance of Claude (Anthropic). Worked examples labeled with a Rardin application, example, model, table or figure number reproduce the data and models of that textbook item, as labeled, for teaching purposes; the course textbook gives the original treatment. The reading assignment for this lecture was Chapter 12 of the textbook.
 
-- Rardin, R. L. *Optimization in Operations Research* (2nd ed.). Pearson.
+- Rardin, R. L. (2016). *Optimization in Operations Research* (2nd ed.). Pearson.
 - Land, A. H., & Doig, A. G. (1960). An automatic method of solving discrete programming problems. *Econometrica, 28*(3), 497–520. (Origin of branch and bound.)
 - Gomory, R. E. (1958). Outline of an algorithm for integer solutions to linear programs. *Bulletin of the American Mathematical Society, 64*(5), 275–278. (Origin of Gomory cuts.)
 - Gurobi Optimization, LLC. *Gurobi Optimizer Reference Manual.* https://docs.gurobi.com (Solver log format and options.)

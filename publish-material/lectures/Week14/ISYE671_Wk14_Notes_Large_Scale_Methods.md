@@ -800,7 +800,7 @@ Gurobi natively supports **lazy constraints** (Benders cuts via callbacks) and *
 
 ## References
 
-- Rardin, R.L. *Optimization in Operations Research*, 2nd edition. Chapter 15 (large-scale methods).
+- Rardin, R.L. (2016). *Optimization in Operations Research*, 2nd edition. Chapter 15 (large-scale methods).
 - Gilmore, P.C. and Gomory, R.E. "A linear programming approach to the cutting-stock problem." *Operations Research*, 9(6):849–859, 1961.
 - Dantzig, G.B. and Wolfe, P. "Decomposition principle for linear programs." *Operations Research*, 8(1):101–111, 1960.
 - Benders, J.F. "Partitioning procedures for solving mixed-variables programming problems." *Numerische Mathematik*, 4:238–252, 1962.

@@ -81,7 +81,7 @@ home:
     - {title: Project, text: Requirements and six case studies, link: project/ISYE671_Project_Requirements.md}
   fineprint:
     - '<b>AMPL license.</b> The labs need an AMPL license, for example a free <a href="https://ampl.com/ce">AMPL Community Edition</a> UUID in place of <code>YOUR-AMPL-LICENSE-UUID</code>.'
-    - '<b>Textbook.</b> Rardin, <i>Optimization in Operations Research</i> (2nd ed.). <a href="REFERENCES.html">All references</a>.'
+    - '<b>Textbook.</b> Rardin, <i>Optimization in Operations Research</i> (2nd ed., 2016). <a href="REFERENCES.html">All references</a>.'
     - '<b>AI assistance.</b> Prepared by the instructor with Claude (Anthropic). The instructor is responsible for all content.'
     - '<b>Files.</b> <a href="{repo_url}/archive/refs/heads/{branch}.zip">Download everything</a> or <a href="{repo_url}/issues">report an error</a>.'
 

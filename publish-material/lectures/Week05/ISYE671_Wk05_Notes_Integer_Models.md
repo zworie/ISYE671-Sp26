@@ -533,5 +533,5 @@ Next lecture: **Chapter 12 — Exact Methods for Integer Optimization**, includi
 
 These notes were written by the instructor for ISYE 671 (Spring 2026) with the assistance of Claude (Anthropic). Worked examples labeled with a Rardin application, example, model, table or figure number reproduce the data and models of that textbook item, as labeled, for teaching purposes; the course textbook gives the original treatment. The reading assignment for this lecture was Chapter 11 of the textbook.
 
-- Rardin, R. L. *Optimization in Operations Research* (2nd ed.). Pearson. The Swedish Steel, NASA capital budgeting, EMS location, Tmark facility location, wastewater network design and Custom Metalworking applications, and Models 11.1, 11.4, 11.7, 11.8, 11.9, 11.20, 11.21 and 11.28, are taken from the textbook as labeled in the text.
+- Rardin, R. L. (2016). *Optimization in Operations Research* (2nd ed.). Pearson. The Swedish Steel, NASA capital budgeting, EMS location, Tmark facility location, wastewater network design and Custom Metalworking applications, and Models 11.1, 11.4, 11.7, 11.8, 11.9, 11.20, 11.21 and 11.28, are taken from the textbook as labeled in the text.
 - Fourer, R., Gay, D. M., & Kernighan, B. W. (2003). *AMPL: A Modeling Language for Mathematical Programming* (2nd ed.). Duxbury / Brooks–Cole.

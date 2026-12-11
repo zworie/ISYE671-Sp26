@@ -63,7 +63,7 @@ These materials were prepared by the instructor with the assistance of Claude (A
 
 ## Sources and citation
 
-The course textbook is Rardin, *Optimization in Operations Research* (2nd ed.). Several lecture notes reproduce data and models from textbook applications and examples for teaching purposes; each is labeled with its Rardin number. Each lecture note ends with its references; the full list is in [REFERENCES.md](REFERENCES.md).
+The course textbook is Rardin, *Optimization in Operations Research* (2nd ed., Pearson, 2016). Several lecture notes reproduce data and models from textbook applications and examples for teaching purposes; each is labeled with its Rardin number. Each lecture note ends with its references; the full list is in [REFERENCES.md](REFERENCES.md).
 
 To cite these materials: Wang, Z. (2026). *ISYE 671: Linear Programming and Network Flows, Spring 2026 course materials.* Northern Illinois University.
 

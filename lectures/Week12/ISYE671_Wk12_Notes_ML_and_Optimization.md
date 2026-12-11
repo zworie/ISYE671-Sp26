@@ -344,7 +344,7 @@ Formulate the LAD regression as an LP. Implement and solve in AMPL. Compare the 
 
 ## References
 
-- Rardin, R.L. *Optimization in Operations Research*, 2nd edition.
+- Rardin, R.L. (2016). *Optimization in Operations Research*, 2nd edition.
 - Bertsimas, D. and Dunn, J. "Optimal classification trees." *Machine Learning*, 106(7):1039–1082, 2017.
 - Elmachtoub, A.N. and Grigas, P. "Smart 'predict, then optimize'." *Management Science*, 68(1):9–26, 2022.
 - Khalil, E.B. et al. "Learning to branch in mixed integer programming." *AAAI*, 2016.
